@@ -38,7 +38,5 @@ For a custom domain (e.g. `privacy.hmlc.example`):
 
 ## Things to fill in before publishing
 
-- Replace **HMLC** with the full legal entity name if different.
-- Confirm the contact email (currently `labella@timeshifter.com.br`).
 - Review the third‑party services list in section 5 and remove anything you do not actually use.
 - If you add analytics or in‑game ads later, update sections 3, 5, and 6 before shipping.
